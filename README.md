@@ -2,6 +2,11 @@
 
 ## IT Help Desk / Service Desk Technician (Entry Level)
 
+Entry-level IT support graduate focused on Windows 10/11 environments, Microsoft 365 administration, and ticket-based troubleshooting, with hands-on experience training non-technical staff on software workflows.
+
+Built structured documentation and simulated support workflows covering Windows 11 tickets, remote desktop support, command-line network diagnostics, and plain-English end-user guides.
+
+Actively seeking Help Desk Technician, Service Desk Analyst, or IT Support Specialist roles.
 ---
 
 ## 🎯 Target Roles
