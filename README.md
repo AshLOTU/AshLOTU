@@ -11,10 +11,11 @@ Actively seeking Help Desk Technician, Service Desk Analyst, or IT Support Speci
 
 ## 🎯 Target Roles
 
-- 
-- 
-- 
-- 
+- Help Desk Technician (Tier 1)
+- IT Support Specialist
+- Service Desk Analyst
+- Desktop Support Technician (Junior)
+
 
 ---
 
