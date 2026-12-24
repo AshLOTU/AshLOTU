@@ -21,10 +21,8 @@ Actively seeking Help Desk Technician, Service Desk Analyst, or IT Support Speci
 
 ## 🧠 Core Help Desk Skills
 
-### 
-- 
-- 
-- 
+### Knowledge of Ticketing System
+- [View Repository → Understanding of Ticketing System](https://github.com/AshLOTU/Understanding-of-Ticketing-System)
 
 ### 
 - 
